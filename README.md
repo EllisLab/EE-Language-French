@@ -8,6 +8,7 @@
 - Set the language preference in ExpressionEngine Control Panel
 
 ## Changes Between Versions
+- [7.5.28 -> 7.6](https://github.com/Biscuiterie975/EE-French-7x/commit/c98fcecd1fa83ce63dca142baad4a3fd65867b93)
 - [7.5.27 -> 7.5.28](https://github.com/Biscuiterie975/EE-English-7X/commit/88116b9fbbf6db2152bfa7f4d0c3edcbf78cd4c1)
 - [7.5.26 -> 7.5.27](https://github.com/Biscuiterie975/EE-English-7X/commit/88116b9fbbf6db2152bfa7f4d0c3edcbf78cd4c1)
 - [7.5.25 -> 7.5.26](https://github.com/EllisLab/EE-Language-French/pull/183/changes/7051764d91571ff2b779a12255f80ee41a4397e2)
