@@ -37,6 +37,18 @@ $lang = array(
     
     'prepMajorUpgrade_step' =>
     'Exécution des vérifications et des préparations',
+    
+    'major_upgrade_use_composer' =>
+    'Composer gère le cœur de ce site. Utilisez Composer pour effectuer la mise à niveau vers ExpressionEngine %d.',
+
+    'update_target_not_kept' =>
+    'Impossible de déterminer pour quelle version cette mise à jour a été initiée. Veuillez tenter de relancer la mise à jour.',
+
+    'could_not_keep_update_target' =>
+    'Impossible d\’enregistrer la version à laquelle cette mise à jour se rapporte. Vérifiez que %s est accessible en écriture puis relancez la mise à jour.',
+
+    'composer_manifest_invalid' =>
+    'Impossible de déterminer si Composer gère le cœur de ce site car %s ne contient pas d\’objet JSON. Corrigez le fichier et réessayez la mise à jour.',
 
     'preflight_moving_addons_to_user_folder' =>
     'Déplacement des add-ons dans le dossier utilisateur',
@@ -96,7 +108,35 @@ Code de statut renvoyé: %s',
     'Impossible de vérifier la signature ou l\'intégrité du fichier de mise à jour téléchargé. Reçu le hachage (hash) :
 
 %s',
+    'missing_package_signature' =>
+    'Impossible de vérifier le fichier de mise à jour ; la signature avec laquelle il a été téléchargé est introuvable.',
 
+    'could_not_verify_before_unzip' =>
+    'Impossible de vérifier le fichier de mise à jour avant sa décompression. Il est absent, incomplet ou a été modifié depuis sa vérification.',
+
+    'could_not_verify_package' =>
+    'Impossible de vérifier la signature ou l\’intégrité du paquet de mise à jour. Empreinte obtenue:
+
+%s',
+
+    'package_file_not_found' =>
+    'Impossible de trouver le fichier : %s',
+
+    'package_file_not_copied' =>
+    'Impossible de copier le paquet de mise à jour dans le dossier de mise à jour : %s',
+
+    'package_version_not_found' =>
+    'Impossible de lire la version d’ExpressionEngine à partir du paquet de mise à jour.',
+
+    'package_not_announced_release' =>
+    'Le paquet de mise à jour est ExpressionEngine %s et non la version %s pour laquelle cette mise à jour a été vérifiée.',
+
+    'package_older_than_installed' =>
+    'Le paquet de mise à jour est ExpressionEngine %s qui est plus ancien que la version installée, %s.',
+
+    'update_completion_pending' =>
+    'La dernière mise à jour vers ExpressionEngine %s, n\’a pas pu mener ses étapes finales à terme. Exécutez <code>php eecli.php update --complete</code> depuis la ligne de commande avant de lancer une nouvelle mise à jour. Si un module complémentaire empêche cette commande de se terminer, désactivez son extension et relancez la commande.',
+    
     'try_again_later' =>
     'Réessayer dans quelques minutes ou contacter le support si le problème persiste.',
 

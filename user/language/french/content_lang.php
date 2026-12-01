@@ -125,6 +125,8 @@ $lang = array(
     'edit_entry_success_desc' => 'L\'entrée <a href=\'%1$s\'><b>%2$s</b></a> a été mise à jour à %3$s.',
 
     'edit_entry_with_title' => 'Editer l\'entrée: %s',
+    
+    'edit_entry_with_styled_title' => 'Editer l\'entrée: <span>[%s]</span>',
 
     'entries' => 'Entrées',
 
@@ -784,6 +786,10 @@ $lang = array(
     'upload_file' => 'Téléverser le fichier',
 
     'upload_to' => 'Téléverser dans %s',
+    
+    'update_url_title' => 'Mettre à jour le titre de l\’URL',
+
+    'update_structure_url' => 'Mettre à jour la structure des URL',
 
     'url' => 'URL',
 

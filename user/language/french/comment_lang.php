@@ -66,6 +66,10 @@ $lang = array(
 
     'cmt_unsubscribe' => 'Se désinscrire de ce commentaire',
 
+    'cmt_unsubscribe_confirm' => 'Veuillez confirmer que vous souhaitez supprimer votre abonnement à l\’élément suivant :',
+
+    'cmt_unsubscribe_confirm_button' => 'Se désinscrire',
+
     'cmt_will_be_reviewed' => 'Votre commentaire sera vérifié par un modérateur avant approbation.',
 
     'cmt_you_have_been_removed' => 'Vous avez été désabonné(e) de la réception de nouvelles notifications.',

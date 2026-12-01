@@ -105,6 +105,8 @@ $lang = array(
     'pro_license_error_na' => 'L\'état de la Licence ExpressionEngine Pro est inconnu.',
     'pro_license_error_invalid' => 'La Licence Pro d\'ExpressionEngine Pro n\'est pas valide pour ce site.',
     'pro_license_error_expired' => 'La Licence Pro d\'ExpressionEngine a expiré.',
+    
+    'pro_license_error_unverified' => 'Les vérifications de licence pour ExpressionEngine Pro ont échoué depuis plus de 14 jours. Veuillez vous assurer que ce site et votre navigateur sont en mesure d\’accéder à updates.expressionengine.com',
 
     'pro_license_check_instructions' => 'Puisque ce site possède plusieurs membres, il lui sera requis une licence payante. %s.<br><br>Merci de vérifier la <a href="%s">Clé de licence du site</a>  et rendez vous à la section <a href="https://expressionengine.com/store/licenses" target="_blank">Licences</a> sur ExpressionEngine.com',
 
