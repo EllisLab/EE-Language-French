@@ -412,6 +412,7 @@ $lang = array(
     'command_update_missing_avatar_path_message'                => 'Votre processus de mise à jour échouera sans avoir d\'abord réglé un chemin d’avatars .',
     'command_update_enter_full_avatar_path'                     => 'Entrez un chemin d\'avatars complet',
     // update options
+    'command_update_option_complete'                            => 'Exécuter les vérifications post-mise à jour et les procédures de fin d\’opération.',
     'command_update_option_rollback'                            => 'Faire marche arrière sur la dernière mise à jour',
     'command_update_option_verbose'                             => 'Verbose output',
     'command_update_option_microapp'                            => 'Opérer comme microapp',
@@ -420,7 +421,16 @@ $lang = array(
     'command_update_option_force_addon_upgrades'                => 'Opère de façon automatique tous les updaters de add-ons à la fin de la mise à jour (expert)',
     'command_update_option_y'                                   => 'Passer outre sur les confirmations. Ne faites pas cela.',
     'command_update_option_skip_cleanup'                        => 'Passer outre sur les étapes de nettoyage après la mise à jour',
-	
+	'command_update_option_package'                             => 'Chemin vers un paquet de mise à jour (zip) déjà présent sur ce serveur. Nécessite --signature et --version expert. Une seule mise à jour peut être exécutée simultanément sur un site.',
+    'command_update_option_signature'                           => 'Chemin vers un fichier contenant la signature du paquet de mise à jour',
+    'command_update_option_expect_version'                      => 'La version exacte d\’ExpressionEngine contenue dans le paquet de mise à jour, par exemple 7.5.29',
+    'command_update_package_options_together'                   => 'Les options --paquet, --signature et --version expert doivent être utilisées ensemble.',
+    'command_update_getting_info_from_package'                  => 'Vérification du paquet de mise à jour qui a été fourni',
+    'command_update_package_version_mismatch'                   => 'Le paquet de mise à jour contient ExpressionEngine %s, et non %s comme prévu.',
+    'command_update_package_is_older'                           => 'Le paquet de mise à jour contient ExpressionEngine %s qui est plus ancien que la version installée (%s).',
+    'command_update_already_running'                            => 'Une autre mise à jour est en cours sur ce site via la ligne de commande. Attendez qu\'elle se termine puis exécutez à nouveau la commande.',
+    'command_update_site_changed_while_waiting'                 => 'La version d\’ExpressionEngine installée a été modifiée pendant l\’exécution de cette commande. Aucune modification n\’a été appliquée. Exécutez à nouveau la commande.',
+    'command_update_completion_pending'                         => 'La dernière mise à jour vers ExpressionEngine %s n\’a pas pu mener ses étapes finales à leur terme. Exécutez la commande « php eecli.php update --complete » avant de lancer une nouvelle mise à jour. Si un module complémentaire empêche cette commande de se terminer, désactivez son extension et relancez la commande.',
 	// Lang entries for command sync:file-usage
      'command_sync_file_usage_description'     => 'Synchronise l\'utilisation du fichier à l\'ensemble des fichiers',
      'command_sync_file_usage_summary'         => '',

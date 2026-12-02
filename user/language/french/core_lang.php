@@ -462,6 +462,9 @@ Si vous êtes l\'auteur de ces changements, merci d\'accepter les modifications 
 
     'cookie_flash' => 'Données Flash',
     'cookie_flash_desc' => 'Messages de feedback utilisateur, cryptés pour des raisons de sécurité.',
+    'cookie_mfa_session' => 'Session MFA ',
+    'cookie_mfa_session_desc' => 'Mémorise une vérification multifacteur réussie pour une durée limitée, sans pour autant maintenir la session de l\’utilisateur ouverte.',
+    'cookie_mfa_session_lifetime_desc' => 'Contrôlé par le paramètre de configuration <code>mfa_session_length</code>, exprimé en secondes. Une valeur de 0 désactive la mémorisation de la vérification MFA entre les sessions de connexion.',
 
     'cookie_remember' => 'Me garder en mémoire',
     'cookie_remember_desc' => 'Détermine si un utilisateur est automatiquement connecté en visitant le site.',

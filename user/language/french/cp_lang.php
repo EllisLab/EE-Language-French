@@ -39,6 +39,8 @@ $lang = array(
     'snow_theme' => 'Thème neige',
     
     'slate_theme' => 'Thème ardoise',
+    
+    'contrast_theme' => 'Thème de contraste',
 
     'dark' => 'Sombre',
 
@@ -47,6 +49,8 @@ $lang = array(
     'snow' => 'Neige',
 
     'slate' => 'Ardoise',
+
+    'contrast' => 'Contraste',
 
     'jump_menu_item' => 'Saute Menu',
 
@@ -746,7 +750,8 @@ $lang = array(
     'license_invalid_license_key' => 'Clé de licence invalide',
     'license_missing_license_key' => 'Clé de licence manquante',
     'license_na' => 'Inconnu',
-
+    'license_unverified' => 'Non vérifié',
+    'license_check_notice_desc' => 'ExpressionEngine n\'a pas pu vérifier la licence de ce site depuis plus d\'une semaine. Veuillez vous assurer que ce site et votre navigateur peuvent accéder à <b>updates.expressionengine.com</b>. Les fonctionnalités sous licence sont suspendues après 14 jours sans vérification réussie.',
     'purchase_pro_license' => 'Acheter une licence pro',
     'renew_pro_license' => 'Renouveler la licence pro',
     'update_site_domain' => 'Mettre à jour le domaine du site',

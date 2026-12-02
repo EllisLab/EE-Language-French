@@ -89,7 +89,7 @@ $lang = array(
 
     'invalid_mime' => 'Type mime non valide, le fichier n\'a pas pu être traité.',
 
-    'invalid_short_name' => 'Le nom court de manipulation d\'image ne peut contenir que des caractères alphanumériques, des tirets et des sous-tirets et ne peut pas utiliser des noms de manipulation intégrés tels que thumbs, resize, crop, rotate, webp ou avif.',
+    'invalid_short_name' => 'Le nom court de manipulation d\'image ne peut contenir que des caractères alphanumériques, des tirets et des sous-tirets et ne peut être nommé "thumbs".',
 
     'link' => 'Lien',
 
@@ -158,7 +158,9 @@ $lang = array(
     'replace_no_metadata' => 'Seul, le fichier a été remplacé. Le titre, la description, le crédit, la localisation et les catégories n\'ont pas été mises à jour.',
 
     'security_failure' => 'Le type de fichier que vous tentez de télécharger n\'est pas autorisé.',
-    
+     
+     'upload_directory_type_not_allowed' => 'Le répertoire de téléversement &ldquo;%s&rdquo; n\'autorise pas ce type de fichier. Veuillez choisir un autre répertoire.',
+
     'select' => 'Sélectionnez…',
 
     'show_all_files' => 'Tous les %d fichiers',
@@ -998,7 +1000,7 @@ $lang = array(
 
     'move_file' => 'Déplacer le fichier',
 
-    'select_new_destination_for' => 'Sélectionner une nouvelle destination pour:',
+    'select_new_destinatin_for' => 'Sélectionner une nouvelle destination pour:',
 
     'destination' => 'Destination',
 

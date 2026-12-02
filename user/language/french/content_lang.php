@@ -786,6 +786,10 @@ $lang = array(
     'upload_file' => 'Téléverser le fichier',
 
     'upload_to' => 'Téléverser dans %s',
+    
+    'update_url_title' => 'Mettre à jour le titre de l\’URL',
+
+    'update_structure_url' => 'Mettre à jour la structure des URL',
 
     'url' => 'URL',
 
