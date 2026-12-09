@@ -120,7 +120,7 @@ Si vous êtes l\'auteur de ces changements, merci d\'accepter les modifications 
     'error' => 'Erreur',
 
     'file_not_found' => 'Le fichier %s n’existe pas.',
-    
+
     'file_manager' => 'Gestionnaire de fichiers',
 
     'general_error' => 'Les erreurs suivantes ont été détectées',
@@ -164,7 +164,7 @@ Si vous êtes l\'auteur de ces changements, merci d\'accepter les modifications 
     'version_mismatch' => 'La version de votre installation ExpressionEngine (%s) n\'est pas cohérente avec la version signalée (%s). <a href="' . DOC_URL . 'installation/update.html" rel="external"> Merci de mettre de nouveau à jour votre installation de ExpressionEngine</a>.',
 
     'php72_intl_error' => 'Votre extension PHP <code>intl</code> est périmée. Veuillez vous assurer que vous avez la version <code>ICU 4.6</code> ou une version plus récente.',
-    
+
     'license_error' => 'Erreur de licence',
     'license_error_file_not_writable' => 'Le dossier de cache doit être réinscriptible pour faire fonctionner ExpressionEngine Pro',
     'license_error_file_broken' => 'Il y a eu une erreur lors de la validation du statut de licence d\'ExpressionEngine Pro',
@@ -185,7 +185,7 @@ Si vous êtes l\'auteur de ces changements, merci d\'accepter les modifications 
 
     /* Template.php */
     'error_fix_module_processing' => 'Merci de vérifier que le module \'%x\' est installé et que \'%y\' est une méthode compatible avec le module',
-    
+
     'error_fix_install_addon' => 'Merci de vérifier que l\'add-on \'%x\' est installé.',
 
     'error_fix_syntax' => 'Merci de corriger la syntaxe dans votre modèle.',
@@ -205,7 +205,7 @@ Si vous êtes l\'auteur de ces changements, merci d\'accepter les modifications 
     'template_load_order' => 'Classement de chargements de modèles',
 
     'template_loop' => 'Vous avez causé une boucle de modèles due à des sous-modèles incorrectement imbriqués (\'%s\' est appelé de façon récursive)',
-    
+
      'route_not_found' => 'Route de modèle non trouvée.',
 
     /* Email */
@@ -365,7 +365,7 @@ Si vous êtes l\'auteur de ces changements, merci d\'accepter les modifications 
 
     'July' => 'Juillet',
 
-    'August' => 'Aoüt',
+    'August' => 'Août',
 
     'September' => 'Septembre',
 
